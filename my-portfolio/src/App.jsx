@@ -6,18 +6,17 @@ export default function App() {
   // This is where we store our list of projects.
   const [projects, setProjects] = useState([
     {
-      id: '1',
-      title: 'Weather App',
-      description: 'A project to learn about fetching data from a public weather API.',
-      createdAt: Date.now(),
-      thumbnailColor: 'bg-blue-50'
+      id: '',
+      title: '',
+      description: '',
+      
+      thumbnailColor: ''
     },
     {
-      id: '2',
-      title: 'Budget Tracker',
-      description: 'A tool to help users manage their daily expenses and savings goals.',
-      createdAt: Date.now(),
-      thumbnailColor: 'bg-emerald-50'
+      id: '',
+      title: '',
+      description: '',
+      thumbnailColor: ''
     }
   ]);
 
@@ -70,12 +69,8 @@ export default function App() {
         
         {/* Simple Header */}
         <header className="flex items-center gap-3">
-          <div className="p-2 bg-indigo-600 rounded-lg shadow-sm">
-            <Code className="w-6 h-6 text-white" />
-          </div>
           <div>
-            <h1 className="text-2xl font-bold tracking-tight">Code Showcase</h1>
-            <p className="text-gray-500 text-sm italic">Learning React step by step</p>
+            <h1 className="text-2xl font-bold tracking-tight">DOOFENSHMIRTS PORTFOLIOINATOR</h1>
           </div>
         </header>
 
